@@ -53,7 +53,7 @@ export async function submitContactForm(
   if (Object.keys(fieldErrors).length > 0) {
     return {
       status: 'error',
-      message: 'Formda düzeltilmesi gereken alanlar var.',
+      message: 'Bu forum gönderilmek üzere uygun değil.',
       fieldErrors,
     }
   }
@@ -61,7 +61,7 @@ export async function submitContactForm(
   // Simulate processing latency for a realistic submission flow.
   await new Promise((resolve) => setTimeout(resolve, 700))
 
-  console.log('[v0] Yeni destek talebi alındı:', {
+  console.log('Destek talebiniz alınmıştır.', {
     name,
     email,
     company,

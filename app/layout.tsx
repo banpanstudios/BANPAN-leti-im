@@ -17,9 +17,9 @@ const plexMono = IBM_Plex_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'İletişim ve Yardım Merkezi | BANPAN Corporation',
+  title: 'BANPAN iletişim merkezi',
   description:
-    'BANPAN Corporation ile iletişime geçin. Satış, teknik destek, faturalandırma ve genel sorularınız için destek talebi oluşturun.',
+    'BANPAN Corporation ile iletişime geçin. Genel tüm kavramlar için kullanın yardım için support.banpansoftware.com`u ziyaret edin.',
   generator: 'v0.app',
   metadataBase: new URL('https://communication.banpansoftware.com'),
   icons: {
