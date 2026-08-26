@@ -16,7 +16,7 @@ export default function Page() {
         <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.4fr_1fr]">
             <div>
-              <h2 className="mb-6 font-sans text-lg font-bold text-foreground">Destek Talebi Oluştur</h2>
+              <h2 className="mb-6 font-sans text-lg font-bold text-foreground">İletişim talebi oluşturun</h2>
               <ContactForm />
             </div>
             <ContactInfo />
