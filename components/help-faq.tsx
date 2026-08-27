@@ -38,10 +38,10 @@ const faqs = [
       'Temel teknik destek tüm aktif lisans sahipleri için ücretsizdir. Özel entegrasyon, danışmanlık veya saha desteği gibi ek hizmetler ayrıca ücretlendirilir; talebiniz sırasında size bilgi verilir.',
   },
   {
-    value: 'ucret',
-    question: 'Destek hizmeti ücretli mi?',
+    value: 'İletişim',
+    question: 'İletişim ve zaman sistemleri',
     answer:
-      'Temel teknik destek tüm aktif lisans sahipleri için ücretsizdir. Özel entegrasyon, danışmanlık veya saha desteği gibi ek hizmetler ayrıca ücretlendirilir; talebiniz sırasında size bilgi verilir.',
+      'BANPAN communication iletişim servisleri Ülke/Bölge olmak üzere değişlik gösterebilir. Türkiye`de Çanakkale bölgesi hafat sonu hizmetleri servisleri ve hafata içi servisleri  değişiklik gösterebilir. Her ülkede veya bölgede desteklenmeye bilir. Gönderdiğiniz talebleriniz bizlere ulaşamaya bilir. Bu durumda support.banpansoftware.com`a göz atın.',
   },
   
 ]

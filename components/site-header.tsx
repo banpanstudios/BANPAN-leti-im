@@ -8,7 +8,7 @@ export function SiteHeader() {
           <span className="absolute inline-flex size-full animate-ping rounded-full bg-accent opacity-75" />
           <span className="relative inline-flex size-1.5 rounded-full bg-accent" />
         </span>
-        <span className="uppercase">Sistem Durumu: Tüm servisler çalışıyor</span>
+        <span className="uppercase">BAPAN communication iletişim merkezi</span>
         <span className="ml-auto hidden sm:inline">communication.banpansoftware.com</span>
       </div>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-10">
@@ -27,7 +27,7 @@ export function SiteHeader() {
             Destek Kanalları
           </Link>
           <Link href="#sss" className="transition-colors hover:text-foreground">
-            Yardım Merkezi
+           İletişim merkezi
           </Link>
           <Link href="#iletisim-bilgileri" className="transition-colors hover:text-foreground">
             Kurumsal Bilgiler
