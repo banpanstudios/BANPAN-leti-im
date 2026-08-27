@@ -7,11 +7,11 @@ export function SiteFooter() {
             B
           </span>
           <span>
-            © {new Date().getFullYear()} BANPAN Corporation. Tüm hakları saklıdır.
+            © 2014 - {new Date().getFullYear()} 2026 BANPAN Corporation. Tüm hakları saklıdır.
           </span>
         </div>
         <span className="font-mono text-xs text-muted-foreground">
-          communication.banpansoftware.com
+          Servis ve servis hizmetleri BANPAN Corporation'a aiitir. Her kullanımı kendisine ve kullanıcılarına aiitir.
         </span>
       </div>
     </footer>
