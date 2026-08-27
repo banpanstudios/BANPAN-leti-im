@@ -24,15 +24,13 @@ export function ContactHero() {
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-10">
         <div className="max-w-2xl">
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">
-            İletişim &amp; Yardım Merkezi
+            BANPAN Corporation &amp; iletişim merkezi
           </p>
           <h1 className="mt-4 font-sans text-4xl font-bold tracking-tight text-balance text-foreground sm:text-5xl">
             BANPAN Corporation ekibine doğrudan bağlanın.
           </h1>
           <p className="mt-5 text-pretty leading-relaxed text-muted-foreground">
-            Satış, teknik destek, faturalandırma veya iş birliği talepleriniz için aşağıdaki
-            formu doldurun. Talebiniz doğru ekibe yönlendirilir ve size bir takip numarası
-            iletilir.
+           Resmi haklarınız ve BANPAN Corporation kapsamındaki tüm hizmetlerimiz için iletişime geçiniz.
           </p>
         </div>
 

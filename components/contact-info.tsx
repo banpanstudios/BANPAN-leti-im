@@ -4,22 +4,22 @@ import { Badge } from '@/components/ui/badge'
 const channels = [
   {
     icon: MessageCircle,
-    title: 'Canlı Destek',
+    title: 'WhatsApp Business hattımızla iletişime geçin. ',
     description: 'Uygulama içi sohbet ile anında yanıt alın.',
     meta: 'Ort. 3 dk yanıt',
     status: 'Çevrimiçi',
   },
   {
     icon: Phone,
-    title: 'Telefon Desteği',
-    description: '+90 212 555 01 23',
-    meta: 'Hafta içi 09:00–18:00',
+    title: 'Telefon Desteği | TR:numaramız ile ücretiz arayarak dilediğiniz sorunun cevabını alın. ',
+    description: 'TR: 90+; 0542 831 04 69',
+    meta: 'Hafta içi ÖÖ 10.00 ÖS 05.00 | Hafta sonu (Site üstünden doğrulama yapın her zaman aktif olamaya bilir) ÖÖ 11.00 ÖS 03.00',
     status: 'Çevrimiçi',
   },
   {
     icon: Mail,
     title: 'E-posta Desteği',
-    description: 'destek@banpansoftware.com',
+    description: 'communication@banpansoftware.com',
     meta: 'Ort. 4 saat yanıt',
     status: 'Çevrimiçi',
   },
@@ -29,9 +29,9 @@ export function ContactInfo() {
   return (
     <div id="destek-kanallari" className="flex flex-col gap-8">
       <div>
-        <h2 className="font-sans text-lg font-bold text-foreground">Destek Kanalları</h2>
+        <h2 className="font-sans text-lg font-bold text-foreground">Destek KanallarıMIZ</h2>
         <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-          Talebinizin niteliğine göre en uygun kanalı seçin.
+         İletişimizin doğruluğu için doğru olanı yapın.
         </p>
 
         <ul className="mt-4 flex flex-col gap-3">
@@ -71,8 +71,8 @@ export function ContactInfo() {
           <div className="flex items-start gap-3">
             <MapPin className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
             <p className="text-muted-foreground">
-              Maslak Mahallesi, Teknoloji Bulvarı No:42, Kat 8<br />
-              34485 Sarıyer / İstanbul, Türkiye
+              2265 Amphitheatre Parkway, Mountain View, CA 94043
+
             </p>
           </div>
           <div className="flex items-start gap-3">
