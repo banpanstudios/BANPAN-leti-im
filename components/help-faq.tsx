@@ -18,6 +18,7 @@ const faqs = [
     answer:
       'Formu gönderdiğinizde size bir takip numarası (örn. BANPAN-2026-4821) verilir. Bu numarayı e-posta veya telefon desteğinde referans göstererek güncel durumu öğrenebilirsiniz.',
   },
+  
   {
     value: 'kurumsal-sla',
     question: 'Kurumsal müşteriler için özel bir SLA var mı?',
@@ -36,6 +37,13 @@ const faqs = [
     answer:
       'Temel teknik destek tüm aktif lisans sahipleri için ücretsizdir. Özel entegrasyon, danışmanlık veya saha desteği gibi ek hizmetler ayrıca ücretlendirilir; talebiniz sırasında size bilgi verilir.',
   },
+  {
+    value: 'ucret',
+    question: 'Destek hizmeti ücretli mi?',
+    answer:
+      'Temel teknik destek tüm aktif lisans sahipleri için ücretsizdir. Özel entegrasyon, danışmanlık veya saha desteği gibi ek hizmetler ayrıca ücretlendirilir; talebiniz sırasında size bilgi verilir.',
+  },
+  
 ]
 
 export function HelpFaq() {
