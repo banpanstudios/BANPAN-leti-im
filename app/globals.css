@@ -49,9 +49,9 @@
 
 :root {
   color-scheme: dark;
-  --background: oklch(0.16 0.017 258);
-  --foreground: oklch(0.95 0.004 258);
-  --card: oklch(0.195 0.019 258);
+  --background: oklch(40.138% 0.15364 262.23);
+  --foreground: oklch(36.737% 0.169 264.748);
+  --card: oklch(21.759% 0.03181 146.109);
   --card-foreground: oklch(0.95 0.004 258);
   --popover: oklch(0.195 0.019 258);
   --popover-foreground: oklch(0.95 0.004 258);
